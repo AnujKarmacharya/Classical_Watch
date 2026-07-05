@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="author" content="Anuj">
+    <meta name="description" content="HTML Document">
+    <meta name="keywords" content="HTML">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="./javascript/script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <title>Home</title>
+
+    <style>
+        
+        .introduction
+        {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 150px;
+            padding-bottom: 50px;
+        }
+
+        .introduction .description
+        {
+            width: 50%;
+            padding-right: 100px;
+        }
+
+        .introduction .description p
+        {
+            font-size: 20px;
+        }
+
+        .introduction .description p.banner-subtitle {
+            padding: 8px 20px;
+            border: 1px solid;
+            display: inline-block;
+            border-radius: 20px;
+            font-size: 16px;
+        }
+
+        .introduction .description h1
+        {
+            margin: 20px 0px;
+            font-weight: 700;
+            font-size: 50px;
+        }
+
+        .introduction button {
+            padding: 10px;
+            background-color: #F9CF3E;
+        }
+
+        .introduction button img {
+            height: 26px;
+            width: 26px;
+        }
+
+        .introduction .banner-images img {
+            border-top-left-radius: 180px 180px;
+            border-top-right-radius: 90px 90px;
+            border-bottom-right-radius: 225px 210px;
+            border-bottom-left-radius: 135px 100px;
+            object-fit: cover;
+        }
+
+        .top-selling .container .collection-items p{
+            margin: 20px 0px;
+            text-align: center;
+        }
+        .top-selling .container h1{
+            margin: 20px 0px;
+        }
+
+        .top-selling .container .collection-items img{
+            height: 200px;
+            transition: 1s;
+        }
+
+        .top-selling .container .collection-items .collection-1:hover img
+        {
+            transform: scale(1.2);
+        }
+
+        .top-selling .container .collection-items .collection-2:hover img
+        {
+            transform: scale(1.2);
+        }
+
+        .top-selling .container .collection-items .collection-3:hover img
+        {
+            transform: scale(1.2);
+        }
+        
+
+        .top-selling .container .collection-items a{
+            display: flex;
+            justify-content: center;
+        }
+
+        .top-collection .container .collection-items p{
+            margin: 20px 0px;
+            text-align: center;
+        }
+        .top-collection .container h1{
+            margin: 20px 0px;
+        }
+
+        .top-collection .container .collection-items img{
+            height: 200px;
+            transition: 1s;
+        }
+
+        .top-collection .container .collection-items .collection-1:hover img
+        {
+            transform: scale(1.2);
+        }
+
+        .top-collection .container .collection-items .collection-2:hover img
+        {
+            transform: scale(1.2);
+        }
+
+        .top-collection .container .collection-items .collection-3:hover img
+        {
+            transform: scale(1.2);
+        }
+        
+
+        .top-collection .container .collection-items a{
+            display: flex;
+            justify-content: center;
+        }
+
+        .blog-about-research h1{
+            text-align: center;
+        }
+        .blog-about-research p{
+            margin: 10px;
+        }
+        .blog-about-research button{
+            margin: 10px;
+            align-content: center;
+        }
+        
+        
+
+    </style>
+    
+</head>
+
+<body>
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <div class="container">
+            <nav>
+                <!-- ===== Navigation Bar ===== -->
+                <div class="nav_bar">
+                    <div class="logo_img">
+                        <img src="./images/CLASSICAL_WACTH.png" alt="error" height="70px" width="100px">
+                    </div>
+                </div>
+    
+                <!-- ===== Navigation Items ===== -->
+                <div class="nav_menu">
+                    <ul class="nav_list">
+                        <li class="list_item"><a href="home.html" class="nav__link active">HOME</a></li>
+                        <li class="list_item"><a href="./pages/product.html" class="nav__link">PRODUCT</a></li>
+                        <li class="list_item"><a href="./pages/blogs.html" class="nav__link">BLOG</a></li>
+                        <li class="list_item"><a href="./pages/research.html" class="nav__link">RESEARCH</a></li>
+                        <li class="list_item"><a href="./pages/aboutus.html" class="nav__link">ABOUT US</a></li>
+                    </ul>
+                </div>
+    
+                <div class="nav_icon">
+                    <!-- Search Button -->
+                    <button type="button" class="icon search-btn" aria-label="Search" onclick="toggleSearch()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+
+                    <!-- Shopping Cart Button with Badge -->
+                    <button type="button" class="icon cart-btn" aria-label="Shopping Cart" onclick="openCart()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-badge" id="cart-count">2</span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Home Page Contents ===== -->
+    <section class="introduction container">
+        <div class="left_scroll">
+            <button style="border: none; margin-right: 30px;" onclick="change()"><img src="./images/less_than.png" alt="" height="50px" width="50px"></button>
+        </div>
+
+        <div class="description">
+            <p class="banner-subtitle">Store Where Watch Shines</p>
+            <h1><span style="color: #F9CF3E;">Welcome</span> To <br>Classical Watch</h1>
+            <p>Watcher are so made as a reminder - if you don't watch carefully what you do with your time it can slip away from you.</p>
+        </div>
+
+        <div class="banner-images" id="banner-images">
+            <img src="./images/rolex.jpeg" alt="" width="600px" height="500">
+        </div>
+
+        <div class="right_scroll">
+            <button style="border: none;  margin-left: 30px;" onclick="change()"><img src="./images/greater_than.png" alt="" height="50px" width="50px"></button>
+        </div>
+    </section>
+
+    <section class="top-collection bg-dark">
+        <div class="container">
+            <h1>Top Collection</h1>
+            <div class="collection-items row">
+                <div class="collection-1">
+                    <img src="./images/image-1.png" alt="">
+                    <p>Mühle Glashütte</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+                <div class="collection-2">
+                    <img src="./images/image-2.png" alt="">
+                    <p>Rolex Datejust</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+                <div class="collection-3">
+                    <img src="./images/image-4.png" alt="">
+                    <p>Moonwatch</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="top-selling">
+        <div class="container">
+            <h1>Top Selling</h1>
+            <div class="collection-items row">
+                <div class="collection-1">
+                    <img src="./images/image-2.png" alt="">
+                    <p>Rolex Datejust</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+                <div class="collection-2">
+                    <img src="./images/image-3.png" alt="">
+                    <p>Breitling Navitimer</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+                <div class="collection-3">
+                    <img src="./images/image-4.png" alt="">
+                    <p>Moonwatch</p>
+                    <a href="./pages/product.html" class="btn">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-about-research ">
+        <div class="container">
+            <div class="row">
+                <div class="about-section bg bg-dark col-3">
+                    <h1>About <span style="color: #F9CF3E;">Us</span></h1>
+                    <p>"Want to learn more about who we are?
+                        Visit our About Us page to discover our story,
+                        meet our team, and see what makes us unique."</p>
+                    <button class="btn"><a href="./pages/aboutus.html">Our Team</a></button>
+                </div>
+                <div class="research-section col-3">
+                    <h1 style="text-align: center;">Research</h1>
+                    <p>Curious about our work? Visit the Research Page for more.</p>
+                    <button class="btn"><a href="./pages/research.html">Our Research</a></button>
+                </div>
+                <div class="blog-section bg-dark col-3"> 
+                    <h1>Blog</h1>
+                    <p>Fresh perspectives, valuable insights, and industry trends - all in our Blog</p>
+                    <button class="btn"><a href="./pages/blogs.html">Our Blog</a></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="footer-top">
+
+            <div class="container">
+                <div class="row">
+                        <div class="footer-description">
+                            <div class="logo_img">
+                                <img src="./images/CLASSICAL_WACTH.png" alt="error" height="100px" width="150px">
+                            </div>
+                            <div style="margin-top: 20px;" >
+                                <small>Step into timeless elegance at our classical watch shop, where tradition meets craftsmanship.
+                                        Discover a curated collection of exquisite timepieces, each a testament to precision and style.
+                                        Whether you're seeking a vintage heirloom or a contemporary classic, our selection caters to
+                                        connoisseurs and enthusiasts alike. Let us help you find the perfect watch to mark life's most
+                                        memorable moments.</small>
+                            </div>
+                        </div>
+            
+                    <!-- ===== Footer Navigation ===== -->
+                    <div class="nav_footer">
+                        <h3 class="navigation">NAVIGAT<span style="color: #FFD700">IONS</span></h3>
+                        <ul class="footer_nav_menu">
+                            <li class="nav_item"><a href="home.html"><img src="./images/check.png" alt="" width="15px" height="15px" style="margin-right: 5px;">Home</a></li>
+                            <li class="nav_item"><a href="./pages/product.html"><img src="./images/check.png" alt="" width="15px" height="15px" style="margin-right: 5px;">Product</a></li>
+                            <li class="nav_item"><a href="./pages/blogs.html"><img src="./images/check.png" alt="" width="15px" height="15px" style="margin-right: 5px;">Blog</a></li>
+                            <li class="nav_item"><a href="./pages/research.html"><img src="./images/check.png" alt="" width="15px" height="15px" style="margin-right: 5px;">Research</a></li>
+                            <li class="nav_item"><a href="./pages/aboutus.html"><img src="./images/check.png" alt="" width="15px" height="15px" style="margin-right: 5px;">About us</a></li>
+                        </ul>
+                    </div>
+            
+                    <!-- ===== Contact Items ===== -->
+                    <div class="footer_contact">
+                        <p class="footer_contact_us">CONTACT <span style="color: #FFD700">US</span></p>
+                        <ul class="contact_list">
+                            <li class="contact_item">
+                                <img src="./images/location_logo.png" alt="Location Icon" width="30" height="30">
+                                <span>Kathmandu</span>
+                            </li>
+                            <li class="contact_item">
+                                <img src="./images/mail_logo.png" alt="Email Icon" width="25" height="20">
+                                <span>example@gmail.com</span>
+                            </li>
+                            <li class="contact_item">
+                                <img src="./images/phone_logo.png" alt="Phone Icon" width="30" height="30">
+                                <div class="phone_numbers">
+                                    <span>+977-1-5159266</span>
+                                    <span>+977-1-5159267</span>
+                                    <span>+977-9801202550</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <!-- ===== Social Media ===== -->
+                    <div class="footer_link">
+                        <p class="follow_us">KEEP IN <span style="color: #FFD700">TOUCH</span></p>
+                        <div class="footer-icons">
+                            <a href="https://www.facebook.com/" ><img src="./images/f_logo.png" alt="" ></a>
+                            <a href="https://www.instagram.com/"><img src="./images/instagram_logo.png" alt=""></a>
+                            <a href="https://x.com/"><img src="./images/x_logo.jpg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    <p>Copyright &copy; 2025 | Allright Reserved &reg;.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+
+</html>

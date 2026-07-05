@@ -1,0 +1,319 @@
+*
+{
+    /*margin is outside border padding inside border*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Update your existing .header rule */
+.header {
+    background: rgba(34, 34, 34, 0.95); /* Slightly transparent dark background */
+    backdrop-filter: blur(8px); /* Modern frosted-glass effect */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+h1, h2, h3, .heading, .title {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px; /* Adds that spacious, high-end look */
+}
+
+a {
+    /*Text decoration defines the style of the text*/
+    text-decoration: none;
+}
+
+section {
+    padding: 50px 0;
+}
+
+.bg-dark {
+    background-color: #333;
+    color: #fff;
+}
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.row {
+    /*flex makes the content flexible to style*/
+    display: flex;
+    /*justify content helps to position the content*/
+    justify-content: space-between;
+    margin: 15px -15px;
+}
+
+.col-3,
+.col-6 {
+    padding: 0 15px;
+}
+
+.col-3{
+    width: 33%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.btn {
+    background-color: #f9cf3e;
+    color: #333;
+    border: 1px solid #f9cf3e;
+    border-radius: 0;
+    padding: 12px 20px;
+}
+
+.btn:hover {
+    background-color: #fff;
+}
+
+.header{
+    /*z-index is the ovelapping of the content*/
+    background: #222;
+    width: 100%;
+    padding: 15px 0;
+    position: fixed;
+    z-index: 9;
+}
+
+nav
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    vertical-align: center;
+}
+nav .nav_bar{
+    display: flex;
+    margin-left: 50px;
+    position: relative;
+    align-items: center;
+}
+
+
+
+nav .nav_bar .nav_name {
+    text-decoration: none;
+    color: #FFD700;
+    font-size: 30px;
+    font-weight: 1000;
+}
+
+nav .nav_menu ul
+{
+    display: flex;
+}
+
+nav .nav_menu ul .list_item
+{
+    display: flex;
+    margin-left: 50px;
+    text-decoration: none;
+}
+
+nav .nav_menu a
+{
+    /*font weight is the boldness of the content*/
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+nav .nav_menu a::before
+{
+    /*transition is the time to transtion*/
+    content: '';
+    width: 0;
+    height: 2px;
+    margin-left: auto;
+    display: block;
+    background: #fff;
+    transition: .5s;
+    margin-bottom: 3px;
+}
+
+nav .nav_menu a:hover::before 
+{
+    width: 100%;
+}
+
+nav .nav_menu a::after
+{
+    content: '';
+    width: 0;
+    height: 2px;
+    margin-right: auto;
+    display: block;
+    background: #fff;
+    transition: .5s;
+    margin-top: 3px;
+}
+
+nav .nav_menu a:hover::after 
+{
+    width: 100%;
+}
+
+/* ===== Navigation Icons Styling ===== */
+nav .nav_icon {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 50px;
+}
+
+nav .nav_icon .icon {
+    background: #333333;
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 50%; /* A perfect circle looks much more refined for luxury brands */
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+nav .nav_icon .icon svg {
+    transition: stroke 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover & Active Luxury Effects */
+nav .nav_icon .icon:hover {
+    background: #111111;
+    border-color: #FFD700;
+    color: #FFD700;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+nav .nav_icon .icon:hover svg {
+    transform: scale(1.1);
+}
+
+/* Cart Notification Badge */
+.cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #f9cf3e;
+    color: #111111;
+    font-size: 11px;
+    font-weight: 800;
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #222222;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+
+
+footer
+{
+    background: #222;
+    width: 100%;
+    color: #fff;
+}
+
+footer .footer-top {
+    padding: 50px 0;
+}
+
+footer .footer-description
+{
+    width: 40%;
+}
+
+footer .nav_footer .navigation
+{
+    margin-bottom: 30px;
+}
+
+footer .nav_footer ul .nav_item
+{
+    display: flex;
+    text-decoration: none;
+    margin: 7px;
+}
+
+footer .nav_footer ul a 
+{
+    text-decoration: none;
+    color: #fff;
+}
+
+/* ===== Footer Contact Flexbox Styling ===== */
+footer .footer_contact .contact_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer .footer_contact .contact_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+footer .footer_contact .contact_item img {
+    margin-top: 2px; /* Aligns the icon perfectly with the first line of text */
+    flex-shrink: 0;  /* Prevents icons from shrinking on narrow mobile screens */
+}
+
+footer .footer_contact .phone_numbers {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .footer_link .footer-icons{
+    margin-top: 10px;
+}
+footer .footer_link .footer-icons a
+{
+    padding: 10px 10px 0 0;
+}
+
+footer .footer_link .footer-icons a img{
+    height: 24px;
+    width: 24px;
+    border-radius: 6px;
+}
+
+footer .footer_contact .contact_table i
+{
+    color: #FFD700;
+}
+
+footer .footer-bottom {
+    background-color: #333;
+}
+
+footer .footer-bottom .copyright p {
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+
